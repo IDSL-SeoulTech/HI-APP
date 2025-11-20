@@ -39,3 +39,4 @@ python clip_test.py --model {model_name} --train_set {ImageNet Trainset Director
 
 
 
+# HI-APP
